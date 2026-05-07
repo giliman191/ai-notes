@@ -2,9 +2,9 @@
 
 **VERMAN GEORGE BOGDAN** — Grupa **RECUPERARE MATERIE (AN 2)** — SIMPRE 2026
 
-🔗 **Link publicare (live):** [https://ai-notes-...vercel.app](https://)
+🔗 **Link publicare (live):** [https://ai-notes-swart.vercel.app](https://ai-notes-swart.vercel.app)
 📺 **Link video prezentare (YouTube nelistat):** [https://youtu.be/...](https://)
-💻 **Repository GitHub:** [https://github.com/[user]/ai-notes](https://)
+💻 **Repository GitHub:** [https://github.com/giliman191/ai-notes](https://github.com/giliman191/ai-notes)
 
 ---
 
