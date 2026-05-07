@@ -1,6 +1,6 @@
 # AI Notes — Proiect Cloud Computing
 
-**[NUME PRENUME]** — Grupa **[X]** — SIMPRE 2026
+**VERMAN GEORGE BOGDAN** — Grupa **RECUPERARE MATERIE (AN 2)** — SIMPRE 2026
 
 🔗 **Link publicare (live):** [https://ai-notes-...vercel.app](https://)
 📺 **Link video prezentare (YouTube nelistat):** [https://youtu.be/...](https://)
